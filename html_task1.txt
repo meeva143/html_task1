@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Haqqimda</title>
+</head>
+<body>
+<h1>Merva Haciyeva</h1>
+<p>Men<em> Xezer Universitetinde</em><strong> Komputer Elmleri</strong> uzre tehsil aliram.</p>
+<p>HTML oyrenirem</p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQesocCsN-OiTRYfzv7BLWuwSzE4_kdzxwK7Zw7zIHzKWp5LAekL-fz_jFw&s=10" alt="Sekil" width="200">
+<h2>Sevimli 3 saytim:</h2>
+<ul>
+<li><a href="https://www.youtube.com" target="_blank">Youtube</a></li>
+<li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+<li><a href="https://www.pinterest.com" target="_blank">Pinterest</a></li>
+</ul>
+<h3>Pese meqsedim:</h3>
+<p>Menim esas pese meqsedim<strong> Data Analytics</strong> olmaqdir. Bu sahede ozumu inkisaf etdirmek isteyirem</p>
+</body>
+</html>
